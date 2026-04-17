@@ -1,14 +1,14 @@
 import React, { useEffect, useState } from 'react'
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
-import Crud from './components/Crud';
-import About from './components/About';
+import Home from './components/Home';
+import Login from './components/auth/Login';
 
 export default function App() {
     return (
         <BrowserRouter>
             <Routes>
-                <Route path="/" element={<Crud />} />
-                <Route path="/about" element={<About />} />
+                <Route path="/" element={<Home />} />
+                <Route path="/login" element={<Login />} />
             </Routes>
         </BrowserRouter>
     );
